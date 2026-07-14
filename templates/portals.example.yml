@@ -458,6 +458,58 @@ search_queries:
     query: 'site:linkedin.com/jobs "Software Engineer" OR "Backend Engineer" OR "Frontend Engineer" Turkey OR Türkiye OR Ankara OR Istanbul'
     enabled: false
 
+  # -- LATAM / Latin America portals --
+  # WebSearch queries for Colombian, Mexican, Argentine and regional job portals.
+  # [CUSTOMIZE] Replace keywords with your target roles and location.
+
+  - name: LinkedIn Colombia — Full Stack
+    query: 'site:linkedin.com/jobs Colombia "Full Stack" OR "Software Engineer" OR "Desarrollador" OR "Backend" Colombia'
+    enabled: false
+
+  - name: LinkedIn Medellín — Developer
+    query: 'site:linkedin.com/jobs Medellín "Software" OR "Desarrollador" OR "Full Stack" OR "Backend" OR "Frontend"'
+    enabled: false
+
+  - name: LinkedIn LATAM — Remote Full Stack
+    query: 'site:linkedin.com/jobs "Latin America" OR "LATAM" OR "Remote" "Full Stack" OR "Software Engineer" OR "Backend"'
+    enabled: false
+
+  - name: LinkedIn Mexico — Full Stack
+    query: 'site:linkedin.com/jobs Mexico "Full Stack" OR "Software Engineer" OR "Ingeniero" OR "Desarrollador"'
+    enabled: false
+
+  - name: Computrabajo Colombia — Full Stack
+    query: 'site:computrabajo.com.co "Full Stack" OR "Desarrollador" OR "Ingeniero de Software" OR Angular OR Java'
+    enabled: false
+
+  - name: Computrabajo Mexico — Full Stack
+    query: 'site:computrabajo.com.mx "Full Stack" OR "Desarrollador" OR "Ingeniero" OR Angular OR Java'
+    enabled: false
+
+  - name: Computrabajo Argentina — Full Stack
+    query: 'site:computrabajo.com.ar "Full Stack" OR "Desarrollador" OR "Software" OR Angular OR Java'
+    enabled: false
+
+  - name: Elempleo Colombia — Desarrollador
+    query: 'site:elempleo.com Colombia OR Medellín OR Bogotá "Desarrollador" OR "Full Stack" OR "Ingeniero" OR Angular'
+    enabled: false
+
+  - name: Get on Board — LATAM Full Stack
+    query: 'site:getonbrd.com "Full Stack" OR "Software Engineer" OR "Backend" OR "Frontend" OR "Senior"'
+    enabled: false
+
+  - name: Magneto Colombia — Full Stack
+    query: 'site:magnetoempleos.com "Full Stack" OR "Desarrollador" OR "Software" OR Angular OR Java'
+    enabled: false
+
+  - name: Indeed Colombia — Full Stack
+    query: 'site:co.indeed.com "Full Stack" OR "Desarrollador" OR "Software" OR Angular OR Java'
+    enabled: false
+
+  - name: Wellfound — Remote LATAM
+    query: 'site:wellfound.com Colombia OR "Latin America" OR "Remote" "Software Engineer" OR "Full Stack" OR "Backend"'
+    enabled: false
+
 # -- Tracked companies --
 # Companies whose career pages are checked directly.
 # scan_method: playwright (default), websearch, local_parser
@@ -1642,6 +1694,166 @@ tracked_companies:
     notes: "Istanbul. E-commerce marketplace (Doğuş Group)."
     enabled: false
 
+  # ============================================================
+  # -- LATAM / Latin America market
+  # ============================================================
+  # Tech companies for candidates targeting the LATAM market.
+  # WebSearch queries (Computrabajo, LinkedIn-CO, Elempleo, Magneto)
+  # live in the `search_queries:` section above.
+  #
+  # Key LATAM market notes:
+  #   - Salaries are often quoted MONTHLY or ANNUAL in local currency (COP, MXN, ARS)
+  #   - Common benefits: EPS/health insurance, primas (bonuses), cesantías (Colombia),
+  #     vale de comida/despensa (Mexico), aguinaldo (Mexico)
+  #   - Contract types: indefinite term (Colombia), outsourced/nómina, contractor/freelance
+  #   - Remote / home office is common for tech roles
+  #   - Use language.output: es for Spanish-language evaluations
+  # ============================================================
+
+  - name: Mercado Libre
+    careers_url: https://jobs.lever.co/mercadolibre
+    notes: "Argentina/LATAM. E-commerce + fintech leader (Mercado Pago). Strong tech org."
+    enabled: false
+
+  - name: Rappi
+    careers_url: https://jobs.lever.co/rappi
+    notes: "Colombia/LATAM. Delivery unicorn. Engineering hubs in Medellín, Bogotá."
+    enabled: false
+
+  - name: Nubank
+    careers_url: https://nubank.com.br/careers
+    scan_method: websearch
+    scan_query: 'site:nubank.com.br/careers OR site:jobs.lever.co/nubank "Software Engineer" OR "Backend" OR "Frontend"'
+    notes: "Brazil/Colombia/Mexico. Fintech leader. Strong remote culture."
+    enabled: false
+
+  - name: Bitso
+    careers_url: https://jobs.lever.co/bitso
+    notes: "Mexico. Crypto exchange. LATAM-focused."
+    enabled: false
+
+  - name: Platzi
+    careers_url: https://platzi.com/careers
+    scan_method: websearch
+    scan_query: '"platzi" careers "software" OR "engineer" OR "developer" OR "frontend" OR "backend"'
+    notes: "Colombia/LATAM. Online education platform."
+    enabled: false
+
+  - name: Truora
+    careers_url: https://jobs.lever.co/truora
+    notes: "Colombia. Identity verification. YC-backed."
+    enabled: false
+
+  - name: Sofka Technologies
+    careers_url: https://sofka.com.co/careers
+    scan_method: websearch
+    scan_query: '"sofka technologies" "Software Engineer" OR "Desarrollador" OR "Full Stack" OR "Angular"'
+    notes: "Colombia. Nearshore development. Hubs: Medellín, Bogotá, Cali."
+    enabled: false
+
+  - name: Globant
+    careers_url: https://careers.globant.com
+    scan_method: websearch
+    scan_query: '"globant" "Software Engineer" OR "Desarrollador" OR "Angular" OR "Java" Colombia OR Argentina'
+    notes: "Argentina/LATAM. Digital transformation services. Massive LATAM hiring."
+    enabled: false
+
+  - name: Endava
+    careers_url: https://www.endava.com/careers
+    scan_method: websearch
+    scan_query: '"endava" "Software Engineer" OR "Developer" Colombia OR Medellín OR Bogotá OR Argentina'
+    notes: "UK-headquartered, strong LATAM presence (Colombia, Argentina, Mexico)."
+    enabled: false
+
+  - name: BairesDev
+    careers_url: https://www.bairesdev.com/careers
+    scan_method: websearch
+    scan_query: '"bairesdev" "Software Engineer" OR "Full Stack" OR "Developer" OR "Angular" OR "Java"'
+    notes: "Argentina. Nearshore development. Hires across LATAM."
+    enabled: false
+
+  - name: Ualá
+    careers_url: https://jobs.lever.co/uala
+    notes: "Argentina/LATAM. Fintech."
+    enabled: false
+
+  - name: Stori
+    careers_url: https://jobs.lever.co/stori
+    notes: "Mexico. Fintech. YC-backed."
+    enabled: false
+
+  - name: Konfio
+    careers_url: https://jobs.lever.co/konfio
+    notes: "Mexico. Fintech/SME lending."
+    enabled: false
+
+  - name: Clip
+    careers_url: https://jobs.lever.co/clip
+    notes: "Mexico. Payment processing. YC-backed."
+    enabled: false
+
+  - name: Mural
+    careers_url: https://jobs.lever.co/mural
+    notes: "Argentina/US. Digital whiteboard. Remote-first."
+    enabled: false
+
+  - name: Devo
+    careers_url: https://www.devo.com/careers
+    scan_method: websearch
+    scan_query: '"devo" "Software Engineer" OR "Backend" OR "Full Stack" Colombia OR Mexico OR Spain'
+    notes: "Spain/LATAM. Cloud SIEM. Hires in Colombia, Mexico, Spain."
+    enabled: false
+
+  - name: Cabify
+    careers_url: https://cabify.com/jobs
+    scan_method: websearch
+    scan_query: '"cabify" "Software Engineer" OR "Backend" OR "Frontend" LATAM OR Colombia OR Mexico'
+    notes: "Spain/LATAM. Mobility platform. LATAM remote hiring."
+    enabled: false
+
+  # -- LATAM providers (zero-token job boards) --
+
+  - name: Get on Board
+    provider: getonbrd
+    enabled: false
+    notes: "LATAM tech job board — programming/engineering category. Zero-token public API."
+
+  - name: Computrabajo Colombia
+    provider: computrabajo
+    careers_url: https://www.computrabajo.com.co
+    computrabajo:
+      keywords: ["full stack", "angular", "java", "desarrollador", "software"]
+      max_pages: 3
+    enabled: false
+    notes: "LATAM job board. Fetches SSR HTML. Customize keywords per your target roles."
+
+  - name: Elempleo Colombia
+    provider: elempleo
+    careers_url: https://www.elempleo.com/co
+    elempleo:
+      keywords: ["full stack", "angular", "java", "desarrollador", "software"]
+      max_pages: 3
+    enabled: false
+    notes: "Colombia job board (ManpowerGroup). Fetches SSR HTML."
+
+  - name: Computrabajo Mexico
+    provider: computrabajo
+    careers_url: https://www.computrabajo.com.mx
+    computrabajo:
+      keywords: ["full stack", "angular", "java", "desarrollador", "software"]
+      max_pages: 3
+    enabled: false
+    notes: "LATAM job board. Mexico-focused search."
+
+  - name: Computrabajo Argentina
+    provider: computrabajo
+    careers_url: https://www.computrabajo.com.ar
+    computrabajo:
+      keywords: ["full stack", "angular", "java", "desarrollador", "software"]
+      max_pages: 3
+    enabled: false
+    notes: "LATAM job board. Argentina-focused search."
+
 # ── Job Boards ────────────────────────────────────────────────────────
 # Multi-employer aggregators. Unlike tracked_companies (one entry = one employer),
 # job boards return offers from many companies in a single API call.
@@ -1739,6 +1951,32 @@ job_boards:
     maxPages: 3
     enabled: false
     notes: "SEA job platform covering ID/SG/MY/VN. Uses searchJobsV3 GraphQL endpoint (v2-alc). WAF blocks non-browser requests — works best from Playwright context."
+
+  # ── LATAM job boards ────────────────────────────────────────────
+  # Public APIs / SSR parsers for Latin American job portals.
+
+  - name: Get on Board
+    provider: getonbrd
+    enabled: false
+    notes: "LATAM tech job board (Chile-based). Programming/engineering category. Public zero-auth JSON:API."
+
+  - name: Computrabajo Colombia
+    provider: computrabajo
+    careers_url: https://www.computrabajo.com.co
+    computrabajo:
+      keywords: ["full stack", "angular", "java", "desarrollador", "software"]
+      max_pages: 3
+    enabled: false
+    notes: "LATAM job board. SSR HTML parser. Customize keywords and country domain (co/mx/ar/cl/pe)."
+
+  - name: Elempleo Colombia
+    provider: elempleo
+    careers_url: https://www.elempleo.com/co
+    elempleo:
+      keywords: ["full stack", "angular", "java", "desarrollador", "software"]
+      max_pages: 3
+    enabled: false
+    notes: "Colombia job board (ManpowerGroup). SSR HTML parser."
 
   # ── HigherEdJobs (university / higher-ed RSS) ────────────────────────
   # Public no-auth RSS category feed. cat_id selects the HigherEdJobs
